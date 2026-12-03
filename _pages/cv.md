@@ -9,7 +9,7 @@ redirect_from:
 
 Profile
 ======
-Hohei Chan is an M.S. student in the School of Software Engineering at South China University of Technology and an intern with the Kling Team at Kuaishou Technology. His current research interests are reinforcement learning, agent systems, and multimodal generation. He was responsible for optimizing the reward model and the prompt enhancement module of the video generation model for the Kling team.
+Hohei Chan is an M.S. student at South China University of Technology. Previously, he was a research intern at KlingAI (2025.9 - 2026.9). His current research focuses on Multimodal Agent (including video generation and understanding).
 
 Names
 ======
@@ -18,18 +18,18 @@ Names
 
 Education
 ======
-* M.S. student, School of Software Engineering, South China University of Technology, 2026 - Present
-* Undergrad student, School of Software Engineering, South China University of Technology, 2022 - 2026
+* M.S. student, South China University of Technology, 2026 - Present
+* B.S. student, South China University of Technology, 2022 - 2026
 
 Experience
 ======
-* Intern, Kling Team, Kuaishou Technology, 2025 - Present
+* Research Intern, KlingAI, 2025.9 - 2026.9
 
 Research Interests
 ======
-* Reinforcement Learning
-* Agent systems
-* Multimodal generation
+* Multimodal Agent (including video generation and understanding)
+* Video Generation & Prompt Enhancement
+* Reinforcement Learning & Multi-Agent Systems
 
 Advisor
 ======
@@ -37,8 +37,7 @@ Advisor
 
 Emails
 ======
-* [hoheichanchx@gmail.com](mailto:hoheichanchx@gmail.com) (preferred)
-* [chenhaoxi@kuaishou.com](mailto:chenhaoxi@kuaishou.com)
+* [hoheichanchx@gmail.com](mailto:hoheichanchx@gmail.com)
 
 Links
 ======

@@ -11,11 +11,22 @@ author_profile: false
 {% for post in site.publications %}
   {% assign has_publications = true %}
 {% endfor %}
-{% assign publications_sorted = site.publications | sort: "year" | reverse %}
-{% assign publication_years = publications_sorted | map: "year" | uniq %}
+{% assign publications_sorted = site.publications | sort: "date" | reverse %}
+{% assign publication_years = publications_sorted | map: "year" | uniq | sort | reverse %}
 
 <div class="pub-hero">
-  <h1 class="pub-hero__title">Publications</h1>
+  <div class="pub-hero__top">
+    <div>
+      <h1 class="pub-hero__title">Publications</h1>
+      <p class="pub-hero__lead">Papers on multimodal agents, video generation, and multi-agent decision making.</p>
+    </div>
+    {% if site.author.googlescholar %}
+      <a class="home-link-pill" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">
+        <svg class="home-pill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+        <span>Google Scholar</span>
+      </a>
+    {% endif %}
+  </div>
 </div>
 
 {% if has_publications %}
@@ -25,10 +36,10 @@ author_profile: false
         {% assign year_posts = publications_sorted | where: "year", year %}
         {% if year_posts.size > 0 %}
           <div class="pub-year-group">
-            <p class="pub-year-label">{{ year }}</p>
+            <p class="pub-year-label"><span>{{ year }}</span></p>
             <div class="pub-list">
               {% for post in year_posts %}
-                <article class="pub-item">
+                <article class="pub-item{% if post.venue_short %} pub-item--{{ post.venue_short | downcase }}{% endif %}">
                   {% include archive-single.html %}
                 </article>
               {% endfor %}
