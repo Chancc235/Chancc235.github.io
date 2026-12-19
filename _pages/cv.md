@@ -31,7 +31,7 @@ Research Interests
 * Video Generation & Prompt Enhancement
 * Reinforcement Learning & Multi-Agent Systems
 
-Advisor
+Supervisor
 ======
 * Prof. [Mengchen Zhao](https://batmanzzmc.github.io/), 2024 - Present
 
