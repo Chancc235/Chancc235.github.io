@@ -8,6 +8,8 @@ suppress_date_meta: true
 authors: "Antao Xiang, Hohei Chan, Jiexin Wang, Ningning Ding, Huiping Zhuang, Deheng Ye, and Mengchen Zhao"
 venue_short: "ICLR"
 venue: "The Fifteenth International Conference on Learning Representations"
+paperurl: "https://arxiv.org/pdf/2612.40912"
+arxivurl: "https://arxiv.org/abs/2612.40912"
 citation: 'Xiang, A., Chan, H., Wang, J., Ding, N., Zhuang, H., Ye, D., &amp; Zhao, M. (2027). &quot;Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning.&quot; <i>The Fifteenth International Conference on Learning Representations</i>.'
 excerpt: "In offline cooperative multi-agent RL scenarios, we propose a diffusion-based framework that guides intermediate denoising steps with centralized coordination critics while preserving decentralized execution."
 paper_abstract: >
@@ -17,6 +19,13 @@ bibtex: |
     title={Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning},
     author={Xiang, Antao and Chan, Hohei and Wang, Jiexin and Ding, Ningning and Zhuang, Huiping and Ye, Deheng and Zhao, Mengchen},
     booktitle={The Fifteenth International Conference on Learning Representations},
-    year={2027}
+    year={2027},
+    eprint={2612.40912},
+    archivePrefix={arXiv},
+    url={https://arxiv.org/abs/2612.40912}
   }
 ---
+
+Related links:
+- [arXiv](https://arxiv.org/abs/2612.40912)
+- [PDF](https://arxiv.org/pdf/2612.40912)

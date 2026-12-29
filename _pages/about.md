@@ -63,7 +63,7 @@ redirect_from:
           <h3>ReFactor: Reflection-Augmented Agentic Video Generation <span class="home-venue-badge home-venue-badge--iclr">ICLR 2027</span></h3>
           <p class="work-item__meta"><strong>Hohei Chan</strong>, Mingxuan Zhu, Shiyuan Liu, Xin Wu, Jiexin Wang, Yi Cai, Junying Chen, and Mengchen Zhao</p>
           <div class="home-pub-actions">
-            <a class="home-pub-link home-pub-link--pdf" href="{{ base_path }}/files/iclr2027-refactor.pdf" target="_blank" rel="noopener">PDF</a>
+            <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/pdf/2612.30972" target="_blank" rel="noopener">PDF</a>
             <input class="home-tldr-input" id="home-tldr-refactor" type="checkbox">
             <label class="home-pub-link" for="home-tldr-refactor">TLDR</label>
             <div class="home-tldr">
@@ -78,6 +78,7 @@ redirect_from:
           <h3>Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning <span class="home-venue-badge home-venue-badge--iclr">ICLR 2027</span></h3>
           <p class="work-item__meta">Antao Xiang, <strong>Hohei Chan</strong>, Jiexin Wang, Ningning Ding, Huiping Zhuang, Deheng Ye, and Mengchen Zhao</p>
           <div class="home-pub-actions">
+            <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/pdf/2612.40912" target="_blank" rel="noopener">PDF</a>
             <input class="home-tldr-input" id="home-tldr-dimac" type="checkbox">
             <label class="home-pub-link" for="home-tldr-dimac">TLDR</label>
             <div class="home-tldr">
@@ -92,7 +93,7 @@ redirect_from:
           <h3>Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation <span class="home-venue-badge home-venue-badge--aaai">AAAI 2027</span></h3>
           <p class="work-item__meta"><strong>Hohei Chan</strong>, Mingxuan Zhu, Shiyuan Liu, Yuanxing Zhang, and Mengchen Zhao</p>
           <div class="home-pub-actions">
-            <a class="home-pub-link home-pub-link--pdf" href="{{ base_path }}/files/aaai2027-memoria.pdf" target="_blank" rel="noopener">PDF</a>
+            <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/pdf/2612.01465" target="_blank" rel="noopener">PDF</a>
             <input class="home-tldr-input" id="home-tldr-memoria" type="checkbox">
             <label class="home-pub-link" for="home-tldr-memoria">TLDR</label>
             <div class="home-tldr">
@@ -107,7 +108,7 @@ redirect_from:
           <h3>VARI: Robust Text-to-Video Generation via Group-Structured Intent Alignment <span class="home-venue-badge home-venue-badge--aaai">AAAI 2027</span></h3>
           <p class="work-item__meta">Mingxuan Zhu*, <strong>Hohei Chan*</strong>, Shiyuan Liu, Yuanxing Zhang, and Lu Chen <span class="home-equal-note">(* Equal contribution)</span></p>
           <div class="home-pub-actions">
-            <a class="home-pub-link home-pub-link--pdf" href="{{ base_path }}/files/aaai2027-vari.pdf" target="_blank" rel="noopener">PDF</a>
+            <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/pdf/2610.18189" target="_blank" rel="noopener">PDF</a>
             <input class="home-tldr-input" id="home-tldr-vari" type="checkbox">
             <label class="home-pub-link" for="home-tldr-vari">TLDR</label>
             <div class="home-tldr">
@@ -122,7 +123,7 @@ redirect_from:
           <h3>PADiff: Predictive and Adaptive Diffusion Policies for Ad Hoc Teamwork <span class="home-venue-badge home-venue-badge--aaai">AAAI 2026</span></h3>
           <p class="work-item__meta"><strong>Hohei Chan</strong>, Xinzhi Zhang, Antao Xiang, Weinan Zhang, and Mengchen Zhao</p>
           <div class="home-pub-actions">
-            <a class="home-pub-link home-pub-link--pdf" href="{{ base_path }}/files/aaai2026-padiff.pdf" target="_blank" rel="noopener">PDF</a>
+            <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/pdf/2511.07260" target="_blank" rel="noopener">PDF</a>
             <input class="home-tldr-input" id="home-tldr-padiff" type="checkbox">
             <label class="home-pub-link" for="home-tldr-padiff">TLDR</label>
             <div class="home-tldr">
@@ -137,7 +138,7 @@ redirect_from:
           <h3>Ad Hoc Teamwork via Offline Goal-Based Decision Transformers <span class="home-venue-badge home-venue-badge--icml">ICML 2025</span></h3>
           <p class="work-item__meta">Xinzhi Zhang, <strong>Hohei Chan</strong>, Deheng Ye, Yi Cai, and Mengchen Zhao</p>
           <div class="home-pub-actions">
-            <a class="home-pub-link home-pub-link--pdf" href="{{ base_path }}/files/icml2025-taget.pdf" target="_blank" rel="noopener">PDF</a>
+            <a class="home-pub-link home-pub-link--pdf" href="https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25h/zhang25h.pdf" target="_blank" rel="noopener">PDF</a>
             <input class="home-tldr-input" id="home-tldr-taget" type="checkbox">
             <label class="home-pub-link" for="home-tldr-taget">TLDR</label>
             <div class="home-tldr">

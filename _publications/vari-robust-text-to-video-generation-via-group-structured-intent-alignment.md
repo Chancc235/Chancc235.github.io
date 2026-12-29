@@ -9,7 +9,7 @@ authors: "Mingxuan Zhu*, Hohei Chan*, Shiyuan Liu, Yuanxing Zhang, and Lu Chen"
 equal_contribution: true
 venue_short: "AAAI"
 venue: "Proceedings of the 41st AAAI Conference on Artificial Intelligence"
-paperurl: "/files/aaai2027-vari.pdf"
+paperurl: "https://arxiv.org/pdf/2610.18189"
 arxivurl: "https://arxiv.org/abs/2610.18189"
 citation: 'Zhu, M.*, Chan, H.*, Liu, S., Zhang, Y., &amp; Chen, L. (2027). &quot;VARI: Robust Text-to-Video Generation via Group-Structured Intent Alignment.&quot; <i>Proceedings of the 41st AAAI Conference on Artificial Intelligence</i>.'
 excerpt: "In text-to-video generation scenarios, we propose a post-training alignment framework that jointly optimizes across equivalent prompt phrasings to enable consistent and robust video generation."

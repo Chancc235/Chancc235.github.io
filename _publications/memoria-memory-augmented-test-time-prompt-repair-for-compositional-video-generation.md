@@ -8,7 +8,7 @@ suppress_date_meta: true
 authors: "Hohei Chan, Mingxuan Zhu, Shiyuan Liu, Yuanxing Zhang, and Mengchen Zhao"
 venue_short: "AAAI"
 venue: "Proceedings of the 41st AAAI Conference on Artificial Intelligence"
-paperurl: "/files/aaai2027-memoria.pdf"
+paperurl: "https://arxiv.org/pdf/2612.01465"
 arxivurl: "https://arxiv.org/abs/2612.01465"
 citation: 'Chan, H., Zhu, M., Liu, S., Zhang, Y., &amp; Zhao, M. (2027). &quot;Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation.&quot; <i>Proceedings of the 41st AAAI Conference on Artificial Intelligence</i>.'
 excerpt: "In compositional video generation scenarios, we propose a memory-augmented prompt repair framework that accumulates past failure-repair experiences at test time to improve complex instruction following."

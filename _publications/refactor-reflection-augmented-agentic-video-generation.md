@@ -8,7 +8,8 @@ suppress_date_meta: true
 authors: "Hohei Chan, Mingxuan Zhu, Shiyuan Liu, Xin Wu, Jiexin Wang, Yi Cai, Junying Chen, and Mengchen Zhao"
 venue_short: "ICLR"
 venue: "The Fifteenth International Conference on Learning Representations"
-paperurl: "/files/iclr2027-refactor.pdf"
+paperurl: "https://arxiv.org/pdf/2612.30972"
+arxivurl: "https://arxiv.org/abs/2612.30972"
 citation: 'Chan, H., Zhu, M., Liu, S., Wu, X., Wang, J., Cai, Y., Chen, J., &amp; Zhao, M. (2027). &quot;ReFactor: Reflection-Augmented Agentic Video Generation.&quot; <i>The Fifteenth International Conference on Learning Representations</i>.'
 excerpt: "In narrative video generation scenarios, we propose a reflection-augmented agentic framework trained with SFT and reflection-anchored RL to adaptively inspect outputs and recover from failures."
 paper_abstract: >
@@ -18,6 +19,13 @@ bibtex: |
     title={ReFactor: Reflection-Augmented Agentic Video Generation},
     author={Chan, Hohei and Zhu, Mingxuan and Liu, Shiyuan and Wu, Xin and Wang, Jiexin and Cai, Yi and Chen, Junying and Zhao, Mengchen},
     booktitle={The Fifteenth International Conference on Learning Representations},
-    year={2027}
+    year={2027},
+    eprint={2612.30972},
+    archivePrefix={arXiv},
+    url={https://arxiv.org/abs/2612.30972}
   }
 ---
+
+Related links:
+- [arXiv](https://arxiv.org/abs/2612.30972)
+- [PDF](https://arxiv.org/pdf/2612.30972)

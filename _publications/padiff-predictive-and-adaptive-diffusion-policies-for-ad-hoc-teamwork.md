@@ -8,7 +8,7 @@ suppress_date_meta: true
 authors: "Hohei Chan, Xinzhi Zhang, Antao Xiang, Weinan Zhang, and Mengchen Zhao"
 venue_short: "AAAI"
 venue: "Proceedings of the 40th AAAI Conference on Artificial Intelligence"
-paperurl: "/files/aaai2026-padiff.pdf"
+paperurl: "https://arxiv.org/pdf/2511.07260"
 arxivurl: "https://arxiv.org/abs/2511.07260"
 citation: 'Chan, H., Zhang, X., Xiang, A., Zhang, W., &amp; Zhao, M. (2026). &quot;PADiff: Predictive and Adaptive Diffusion Policies for Ad Hoc Teamwork.&quot; <i>Proceedings of the 40th AAAI Conference on Artificial Intelligence</i>, 40(24), 19943-19951.'
 excerpt: "In offline multi-agent collaboration scenarios, we propose a diffusion-based decision framework that enables the modeling of various collaboration modes for unknown teammate agents."
